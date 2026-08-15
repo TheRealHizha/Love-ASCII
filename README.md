@@ -25,15 +25,17 @@ Audio Sync – The subtitle interval checks audio.currentTime every 300ms and up
 
 Fade Transitions – CSS fade-out class is applied to subtitles before each update, creating a smooth crossfade.
 
-# 📁 Project Structure
-love-ascii/
-├── index.html          # Main HTML structure
-├── style.css           # Styling (dark theme, responsive, animations)
-├── script.js           # Core logic (fetch, mirroring, timing, audio sync)
-├── ascii.txt           # Raw ASCII art (heart shape)
-├── habibi.mp3          # Background music (must be placed in the same folder)
-├── favicon.ico         # Optional favicon
-└── README.md           # You are here!
+### 📂 Project Structure
+
+| File | Description |
+|------|-------------|
+| `index.html` | Main HTML structure |
+| `style.css` | Styling (dark theme, responsive, animations) |
+| `script.js` | Core logic (fetch, mirroring, timing, audio sync) |
+| `ascii.txt` | Raw ASCII art (heart shape) |
+| `habibi.mp3` | Background music (must be placed in the same folder) |
+| `favicon.ico` | Optional favicon |
+| `README.md` | You are here! |
 
 ------------------------------------------------------------------------------
 # 🚀 Getting Started
@@ -53,7 +55,7 @@ Note: Because of fetch() usage, you must serve the files via a local server (e.g
 Click the "💜 Press The Button 💜" button to activate the full experience.
 
 ------------------------------------------------------------------------------
-#📱 Responsive Breakpoints
+# 📱 Responsive Breakpoints
 
 Desktop: clamp(8px, 1.2vw, 16px) for ASCII font
 
@@ -63,7 +65,7 @@ Mobile (≤480px): clamp(4px, 2vw, 10px)
 
 All subtitle and button sizes scale accordingly.
 
-#💖 Credits
+# 💖 Credits
 
 Created with love by TheRealHizha
 
